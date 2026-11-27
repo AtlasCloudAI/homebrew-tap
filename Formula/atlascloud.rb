@@ -5,21 +5,21 @@
 class Atlascloud < Formula
   desc "CLI for AtlasCloud AI models"
   homepage "https://atlascloud.ai"
-  version "0.1.54"
+  version "0.1.55"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.54/cli_0.1.54_darwin_amd64.tar.gz"
-      sha256 "cfd7545ff9bc704c490511587bdc5a9349731c3536172f9d5c0f0aa4c4623ca5"
+      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.55/cli_0.1.55_darwin_amd64.tar.gz"
+      sha256 "1a01119773c61f6e5a8d65eb572b2d928c7b4729381b57276c183f8945d7e4d0"
 
       define_method(:install) do
         bin.install "atlas"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.54/cli_0.1.54_darwin_arm64.tar.gz"
-      sha256 "43657bfe5493aac0c81e942d38f1943f474fbb1cc7f65b0e10624d2220572eb9"
+      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.55/cli_0.1.55_darwin_arm64.tar.gz"
+      sha256 "907c9792f165ae91b91c93b1d4a544e541d24d99a9d73fbb67561f3061c53972"
 
       define_method(:install) do
         bin.install "atlas"
@@ -29,15 +29,15 @@ class Atlascloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.54/cli_0.1.54_linux_amd64.tar.gz"
-      sha256 "bf7a244573867b233c1d43794c7f6aad01468c071d0fe17adbe5c8c866884ef2"
+      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.55/cli_0.1.55_linux_amd64.tar.gz"
+      sha256 "41eb4a9b4bf517f1b48934944d6c4b78e0d290f63b371c1a74d4b14dbdbd7417"
       define_method(:install) do
         bin.install "atlas"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.54/cli_0.1.54_linux_arm64.tar.gz"
-      sha256 "ead692ec889bd8310a767d19458ce1be4555b7a744d0485673d565da9a3360cf"
+      url "https://github.com/AtlasCloudAI/cli/releases/download/v0.1.55/cli_0.1.55_linux_arm64.tar.gz"
+      sha256 "ca7faa0973b81ccaaf01328a57375635d1c0237194db10c9d2cb058a9067a858"
       define_method(:install) do
         bin.install "atlas"
       end
